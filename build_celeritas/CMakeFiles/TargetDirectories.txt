@@ -1,0 +1,4 @@
+/home/user/persistent/geant4_celeritas/build_celeritas/CMakeFiles/sim.dir
+/home/user/persistent/geant4_celeritas/build_celeritas/CMakeFiles/Tutorial.dir
+/home/user/persistent/geant4_celeritas/build_celeritas/CMakeFiles/edit_cache.dir
+/home/user/persistent/geant4_celeritas/build_celeritas/CMakeFiles/rebuild_cache.dir

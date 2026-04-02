@@ -1,0 +1,31 @@
+/control/verbose 1
+/run/verbose 1
+/event/verbose 0
+/tracking/verbose 0
+/run/numberOfThreads 6
+
+/sample/clearElements
+/sample/setMaterial G4_Fe
+
+/analysis/setFileName fe_test_new.root
+
+/process/em/fluo true
+/process/em/auger true
+/process/em/deexcitationIgnoreCut true
+
+/cuts/setLowEdge 100 eV
+
+/run/setCut 1 um
+/run/initialize
+/gps/particle gamma
+
+
+/gps/ene/type Mono
+/gps/ene/mono 10 keV 
+/gps/pos/type Point
+
+/gps/pos/centre 1.77 0 -1.77 cm
+/gps/direction -0.70710678 0 0.70710678
+
+
+/run/beamOn 1000000

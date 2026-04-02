@@ -1,0 +1,31 @@
+/sample/clearElements
+/sample/setMaterial G4_Al
+/run/initialize
+
+/control/verbose 1
+/run/verbose 1
+/event/verbose 0
+/tracking/verbose 0
+
+/analysis/setFileName al_test
+
+/process/em/fluo true
+/process/em/auger true
+/process/em/deexcitationIgnoreCut true
+
+/cuts/setLowEdge 100 eV
+/run/numberOfThreads 10
+/run/setCut 1 um
+/run/initialize
+/gps/particle gamma
+
+
+
+/gps/ene/mono 5 keV 
+/gps/pos/type Point
+
+/gps/pos/centre 1.77 0 -1.77 cm
+/gps/direction -0.70710678 0 0.70710678
+
+
+/run/beamOn 1000000
